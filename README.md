@@ -53,7 +53,7 @@ O servidor utiliza a porta `3000`:
 http://localhost:3000
 ```
 
-### 6. Testar as rotas no Insomnia ou Postman
+### 5. Testar as rotas no Insomnia ou Postman
 
 Configure o corpo das requisições como JSON (`Body` → `JSON`) quando houver dados para enviar.
 
