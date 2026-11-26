@@ -33,13 +33,7 @@ Instale o Node.js e o MySQL Server. Tenha também o Insomnia ou Postman.
 2. Execute o script `db/schema.sql`.
 3. O script cria o banco `gestao_residuos`, as tabelas `usuario` e `ocorrencia` e insere registros de exemplo.
 
-> Atenção: o script começa com `DROP DATABASE IF EXISTS gestao_residuos`, portanto apaga e recria esse banco ao ser executado.
-
-### 3. Conferir a conexão
-
-A conexão está definida em `src/config/db.js` com host `localhost`, usuário `root` e banco `gestao_residuos`. Ajuste esses dados conforme a configuração local do MySQL. O projeto carrega `dotenv`, mas os parâmetros atuais estão definidos diretamente no arquivo.
-
-### 4. Instalar dependências
+### 3. Instalar dependências
 
 No terminal, entre na pasta `ex1` e execute:
 
@@ -47,7 +41,7 @@ No terminal, entre na pasta `ex1` e execute:
 npm install
 ```
 
-### 5. Iniciar o servidor
+### 4. Iniciar o servidor
 
 ```bash
 npm run dev
